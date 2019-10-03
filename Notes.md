@@ -1,0 +1,1 @@
+* Configuring celery cron might not give expected result due to time zone setting. 
